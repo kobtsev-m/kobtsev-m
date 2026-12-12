@@ -10,5 +10,5 @@ for international clients. That code is under NDA, so it isn't public here:
 - **FirstStep** — no-code B2B platform for training computer-vision models, ~100 business clients: React, Node.js, AWS
 
 ### Contacts
-- Portfolio and CV: https://kobtsev-m.github.io/Portfolio
+- Portfolio and CV: https://kobtsev-m.github.io/portfolio
 - Email: kobtsev.info@gmail.com
